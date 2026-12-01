@@ -1,0 +1,14 @@
+{
+  "name": "india-mode",
+  "version": "1.0.0",
+  "description": "Makes Claude think Indian: ₹ and lakh/crore, GST invoices, UPI-first checkout, India-designed pricing, festival calendar, Hinglish and Indian-English copy, Indian forms, ASCI/CCPA/DPDP compliance.",
+  "author": {
+    "name": "Sumanth Chary",
+    "email": "hello@sumanthdev.me",
+    "url": "https://github.com/SumanthChary"
+  },
+  "homepage": "https://github.com/SumanthChary/india-mode",
+  "repository": "https://github.com/SumanthChary/india-mode",
+  "license": "MIT",
+  "keywords": ["india", "inr", "gst", "upi", "localization", "marketing", "hinglish", "pricing", "skills"]
+}

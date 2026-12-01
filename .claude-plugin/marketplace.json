@@ -1,0 +1,15 @@
+{
+  "name": "india-mode",
+  "owner": {
+    "name": "Sumanth Chary",
+    "email": "hello@sumanthdev.me"
+  },
+  "plugins": [
+    {
+      "name": "india-mode",
+      "source": "./",
+      "description": "Makes Claude think Indian: ₹ and lakh/crore, GST, UPI-first checkout, India pricing, festival calendar, Hinglish copy, Indian forms and compliance.",
+      "version": "1.0.0"
+    }
+  ]
+}
