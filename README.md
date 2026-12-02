@@ -135,6 +135,15 @@ Add `--json` to any command for machine-readable output.
 
 India is too big for one person. Regional packs, corrections (with official sources) and before/after examples are very welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## 🧩 More free skills by Sumanth
+
+| Skill | What it does |
+|---|---|
+| 🇮🇳 **india-mode** | You're here |
+| 🚀 [launch-check](https://github.com/SumanthChary/launch-check) | Pre-launch audit for AI-built apps: leaked keys, RLS, webhooks, SEO, with a Launch Score out of 100 |
+| 📝 [exam-mode](https://github.com/SumanthChary/exam-mode) | Turns any syllabus topic into exam-ready answers for 2, 5 and 10 marks, plus viva questions |
+| 💼 [pitch-pack](https://github.com/SumanthChary/pitch-pack) | Turns any local business into a ready-to-send pitch: website audit, WhatsApp, email, call script |
+
 ## 👋 Author
 
 Built by **Sumanth Chary** — indie developer and digital marketer from Hyderabad, building AI products and running campaigns for Indian businesses.
